@@ -1,7 +1,8 @@
+
 Link for the Streamlit App:- https://flight-ticket-price-predictor.streamlit.app/
 
 App's Welcome Page:- 
-
+<img width="1242" height="646" alt="2" src="https://github.com/user-attachments/assets/d272cb05-ae01-434e-a05c-9df81e1ae703" />
 
 
 OVERVIEW:-
